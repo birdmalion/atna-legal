@@ -1,0 +1,109 @@
+**PRIVACY POLICY**
+
+
+
+Privacy Policy – Agalma Technologies (Designations: ATNA #*NUMBER*) Discord Bots
+
+
+
+Last updated: 10 February 2026
+
+
+
+1\. Data Collected
+
+
+
+The ATNA bots may collect and process:
+
+
+
+Discord user IDs
+
+
+
+Messages sent directly to the bots
+
+
+
+Context necessary to maintain conversation continuity
+
+
+
+No data is collected outside of Discord interactions unless explicitly stated.
+
+
+
+2\. Purpose of Data Use
+
+
+
+Collected data is used solely to:
+
+
+
+Respond to messages
+
+
+
+Maintain conversational context
+
+
+
+Improve interaction quality within the scope of the bot
+
+
+
+3\. Data Storage
+
+
+
+Data may be stored locally on the developer’s system
+
+
+
+Data is not sold, shared, or distributed to third parties
+
+
+
+No advertising or tracking is performed
+
+
+
+4\. Data Retention
+
+
+
+Data may be retained for functionality purposes and deleted at the discretion of the developer.
+
+
+
+Users may request deletion of their stored data if applicable.
+
+
+
+5\. Third-Party Services
+
+
+
+The ATNA bots operate on Discord’s platform and are subject to Discord’s own Terms of Service and Privacy Policy.
+
+
+
+6\. Security
+
+
+
+Reasonable measures are taken to protect stored data, but no system can be guaranteed to be fully secure.
+
+
+
+7\. Changes
+
+
+
+This Privacy Policy may be updated. Continued interaction with the ATNA bots indicates acceptance of the updated policy.
+
+
+
+For questions regarding the Privacy Policy, contact the bot developer on Discord (Username:"birdmalion").

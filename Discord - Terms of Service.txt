@@ -1,0 +1,117 @@
+**TERMS OF SERVICE**
+
+
+
+Terms of Service – Agalma Technologies (Designations: ATNA #*NUMBER*) Discord Bots
+
+
+
+\*The bots with the designation "ATNA" are collectively referred, but not limited to, as ATNA Bots, Agalma Technologies bots, New Arcadia bots or similar.
+
+
+
+Last updated: 10 February 2026
+
+
+
+1\. Description
+
+
+
+ATNA bots are privately developed Discord bots intended primarily for personal and limited-use interaction, including conversation, assistance, and experimental AI behavior.
+
+
+
+2\. Intended Use
+
+
+
+The ATNA bots are designed for:
+
+
+
+Personal use by the developer and authorized users
+
+
+
+Limited interaction within private or controlled Discord servers
+
+
+
+The ATNA bots are not intended to provide professional, medical, legal, or financial advice.
+
+
+
+3\. Authorized Use
+
+
+
+By interacting with the ATNA bots, you agree to:
+
+
+
+Use the bot respectfully
+
+
+
+Avoid attempts to exploit, reverse-engineer, or misuse the bot
+
+
+
+Avoid prompting the bot to engage in illegal or harmful behavior
+
+
+
+Certain instances of the ATNA bots may be restricted to specific authorized users at the developer’s discretion
+
+
+
+The bot owner reserves the right to restrict or terminate access at any time.
+
+
+
+4\. Availability
+
+
+
+The ATNA bots are provided “as is”, without guarantees of uptime, accuracy, or reliability.
+
+
+
+Features may change, break, or be removed without notice.
+
+
+
+5\. Limitation of Liability
+
+
+
+The developer is not responsible for:
+
+
+
+Any actions taken based on bot responses
+
+
+
+Loss of data, disruptions, or unintended behavior
+
+
+
+Any damages arising from the use or inability to use the bots
+
+
+
+Use of the bots is at your own risk.
+
+
+
+6\. Modifications
+
+
+
+These Terms may be updated at any time. Continued use of the ATNA bots constitutes acceptance of the updated Terms.
+
+
+
+For questions regarding these Terms, contact the bot developer on Discord (Username:"birdmalion").
